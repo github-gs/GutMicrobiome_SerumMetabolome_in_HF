@@ -3,7 +3,7 @@
 # GutMicrobiome_SerumMetabolome_in_HF
 ## *Integrating Gut Metagenome and Serum Metabolome Reveals the Causal Relationship of Phocaeicola vulgatus–MTA Axis in Heart Failure*  
 
-Our study comprehensively evaluated the diagnostic potential of gut microbes and serum metabolites in HF and delineates causal microbiome–metabolite interactions contributing to HF pathogenesis, thereby highlighting potential therapeutic targets.  
+Our study comprehensively evaluated the diagnostic potential of gut microbes and serum metabolites in HF and delineates causal microbiome–metabolite interactions contributing to HF pathogenesis, thereby highlighting potential therapeutic targets for HF.  
   
   
 
