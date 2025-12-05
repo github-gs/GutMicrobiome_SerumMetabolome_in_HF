@@ -1,7 +1,7 @@
-![](https://img.shields.io/badge/Python-3.12-brightgreen) ![](https://img.shields.io/badge/R-4.4.1-lightgrey) ![](https://img.shields.io/badge/Version-dev-yellowgreen) [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/github-gs//HEAD) ![](https://img.shields.io/badge/lisense-MIT-orange) 
+<img width="432" height="90" alt="image" src="https://github.com/user-attachments/assets/1ede9a83-8f6d-4fad-9d5f-0ad869d36b9c" />![](https://img.shields.io/badge/Python-3.12-brightgreen) ![](https://img.shields.io/badge/R-4.4.1-lightgrey) ![](https://img.shields.io/badge/Version-dev-yellowgreen) [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/github-gs//HEAD) ![](https://img.shields.io/badge/lisense-MIT-orange) 
 
 # GutMicrobiome_SerumMetabolome_in_HF
-## *Integrating Gut Metagenome and Serum Metabolome Reveals the Causal Relationship of Phocaeicola vulgatus–MTA Axis in Heart Failure*  
+## *Phocaeicola vulgatus–mediated metabolism of 5’-methylthioadenosine alleviates myocardial mitochondrial dysfunction in heart failure*  
 
 Our study comprehensively evaluated the diagnostic potential of gut microbes and serum metabolites in HF and delineates causal microbiome–metabolite interactions contributing to HF pathogenesis, thereby highlighting potential therapeutic targets for HF.  
   
